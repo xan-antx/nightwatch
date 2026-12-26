@@ -6,7 +6,7 @@ on call can change how bad things are.
 
 One HTML file plus a vendored animation library. No build step, no backend.
 
-**Live:** https://vocal-cascaron-3227b4.netlify.app
+**Live:** https://nightwatch-console.netlify.app
 **Requires a WebMCP browser** — ChatGPT's desktop app browser (GPT-5.6 Sol or
 Terra), or Chrome 149+ with `chrome://flags/#enable-webmcp-testing`.
 

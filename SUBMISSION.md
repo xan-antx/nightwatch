@@ -10,7 +10,7 @@ Incident console where the AI agent's tool surface follows severity — tools
 mount as things get worse, unmount when they're over, and a human holds the
 keys. Built for the WebMCP Challenge.
 
-Website: https://vocal-cascaron-3227b4.netlify.app   ← update if you rename
+Website: https://nightwatch-console.netlify.app   ← update if you rename
 
 Topics: webmcp, ai-agents, incident-response, mcp, chatgpt, human-in-the-loop
 
